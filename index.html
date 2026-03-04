@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sneha KK | MERN Stack Developer</title>
+    <meta name="description" content="Portfolio of Sneha KK, an aspiring MERN Stack Developer.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@300;400;500;600&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <div class="cursor-dot" data-cursor-dot></div>
+    <div class="cursor-outline" data-cursor-outline></div>
+    <canvas id="bg-canvas"></canvas>
+    <canvas id="fluid-canvas"></canvas>
+
+    <header class="header">
+        <div class="container nav-container">
+            <a href="#" class="logo">Sneha<span>KK.</span></a>
+            <nav class="nav">
+                <ul class="nav-list">
+                    <li><a href="#hero" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#skills" class="nav-link">Skills</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#projects" class="nav-link">Work</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            <button class="mobile-nav-toggle" aria-controls="primary-navigation" aria-expanded="false">
+                <span class="sr-only">Menu</span>
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero section">
+            <div class="container hero-container">
+                <div class="hero-content fade-in-up">
+                    <span class="subtitle">Welcome to my world</span>
+                    <h1 class="title">Hi, I'm <span class="highlight">Sneha KK</span><br><span
+                            class="typing-text"></span><span class="cursor">|</span></h1>
+                    <p class="description">Aspiring MERN stack developer. I am a passionate, tech enthusiast, and
+                        self-taught developer crafting beautiful digital experiences.</p>
+                    <div class="hero-btns">
+                        <a href="#contact" class="btn btn-primary">Let's Talk</a>
+                        <a href="#projects" class="btn btn-outline">View Work</a>
+                    </div>
+                </div>
+                <div class="hero-visual fade-in-left">
+                    <div class="code-badge">
+                        <i class="fa-solid fa-code"></i>
+                        <span>Developer</span>
+                    </div>
+                </div>
+            </div>
+            <a href="#about" class="scroll-down">
+                <span class="mouse">
+                    <span class="wheel"></span>
+                </span>
+                <span class="arrow">Scroll Down</span>
+            </a>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container about-container">
+                <div class="about-image reveal-image">
+                    <div class="img-wrapper">
+                        <div class="placeholder-img">
+                            <img src="./myimg1.jpg" alt="about-img">
+                        </div>
+                    </div>
+                </div>
+                <div class="about-content fade-in-up">
+                    <span class="section-subtitle">About Me</span>
+                    <h2 class="section-title">Passionate Tech Enthusiast & <br> Self-Taught Developer.</h2>
+                    <p class="text">
+                        I am Sneha KK, an aspiring MERN Stack Developer with a deep passion for technology. As a
+                        self-taught developer, I have dedicated myself to mastering full-stack web development, always
+                        eager to learn new technologies and build meaningful projects.
+                    </p>
+                    <div class="stats">
+                        <div class="stat-item">
+                            <h3 class="stat-number">05+</h3>
+                            <span class="stat-label">Years Experience</span>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">10+</h3>
+                            <span class="stat-label">Projects Built</span>
+                        </div>
+                        <div class="stat-item">
+                            <h3 class="stat-number">MERN</h3>
+                            <span class="stat-label">Stack</span>
+                        </div>
+                    </div>
+                    <a href="#" class="btn btn-text">Download CV <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills & Experience Section -->
+        <section id="skills" class="skills section bg-alt">
+            <div class="container skills-container">
+                <div class="section-header fade-in-up">
+                    <span class="section-subtitle">My Expertise</span>
+                    <h2 class="section-title">Skills & Experience</h2>
+                </div>
+
+                <div class="skills-grid">
+                    <div class="experience-column fade-in-left">
+                        <h3 class="column-title"><i class="fa-solid fa-briefcase"></i> Experience</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <span class="date">2021 - Present</span>
+                                <h4>Senior Frontend Dev</h4>
+                                <span class="company">Tech Studio Inc.</span>
+                                <p>Leading the frontend team and architecting scalable web applications.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="date">2019 - 2021</span>
+                                <h4>UI/UX Designer</h4>
+                                <span class="company">Creative Minds</span>
+                                <p>Designed intuitive user interfaces and conducted user research.</p>
+                            </div>
+                            <div class="timeline-item">
+                                <span class="date">2018 - 2019</span>
+                                <h4>Junior Developer</h4>
+                                <span class="company">StartUp Hub</span>
+                                <p>Assisted in building responsive websites and debugging.</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="skills-column fade-in-right">
+                        <h3 class="column-title"><i class="fa-solid fa-layer-group"></i> Skills</h3>
+                        <div class="skill-bars">
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>HTML5 & CSS3</span>
+                                    <span>95%</span>
+                                </div>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" style="width: 95%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>MongoDB & Express</span>
+                                    <span>85%</span>
+                                </div>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" style="width: 85%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>React.js</span>
+                                    <span>90%</span>
+                                </div>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" style="width: 90%"></div>
+                                </div>
+                            </div>
+                            <div class="skill-item">
+                                <div class="skill-info">
+                                    <span>Node.js</span>
+                                    <span>80%</span>
+                                </div>
+                                <div class="skill-progress">
+                                    <div class="progress-bar" style="width: 80%"></div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Services Section -->
+        <section id="services" class="services section">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <span class="section-subtitle">What I Offer</span>
+                    <h2 class="section-title">My Services</h2>
+                </div>
+                <div class="services-grid">
+                    <div class="service-card fade-in-up">
+                        <div class="icon"><i class="fa-solid fa-code"></i></div>
+                        <h3>Web Development</h3>
+                        <p>Building fast, responsive, and scalable websites using modern technologies.</p>
+                        <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card fade-in-up" style="transition-delay: 0.1s">
+                        <div class="icon"><i class="fa-solid fa-pen-nib"></i></div>
+                        <h3>UI/UX Design</h3>
+                        <p>Creating intuitive and aesthetically pleasing interfaces that drive user engagement.</p>
+                        <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                    <div class="service-card fade-in-up" style="transition-delay: 0.2s">
+                        <div class="icon"><i class="fa-solid fa-mobile-screen"></i></div>
+                        <h3>App Design</h3>
+                        <p>Designing mobile applications that provide seamless experiences across devices.</p>
+                        <a href="#" class="read-more">Read More <i class="fa-solid fa-arrow-right"></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section bg-alt">
+            <div class="container">
+                <div class="section-header fade-in-up">
+                    <span class="section-subtitle">Portfolio</span>
+                    <h2 class="section-title">Recent Work</h2>
+                </div>
+                <div class="projects-grid">
+                    <article class="project-card fade-in-up">
+                        <div class="project-image">
+                            <div class="placeholder-project"></div>
+                            <div class="overlay">
+                                <a href="#" class="icon-btn"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="category">Web Design</span>
+                            <h3>E-Commerce Platform</h3>
+                        </div>
+                    </article>
+                    <article class="project-card fade-in-up" style="transition-delay: 0.1s">
+                        <div class="project-image">
+                            <div class="placeholder-project"></div>
+                            <div class="overlay">
+                                <a href="#" class="icon-btn"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="category">Frontend</span>
+                            <h3>Dashboard UI</h3>
+                        </div>
+                    </article>
+                    <article class="project-card fade-in-up" style="transition-delay: 0.2s">
+                        <div class="project-image">
+                            <div class="placeholder-project"></div>
+                            <div class="overlay">
+                                <a href="#" class="icon-btn"><i class="fa-solid fa-link"></i></a>
+                            </div>
+                        </div>
+                        <div class="project-content">
+                            <span class="category">Branding</span>
+                            <h3>Creative Agency</h3>
+                        </div>
+                    </article>
+                </div>
+                <div class="view-all-container">
+                    <a href="#" class="btn btn-outline">View All Projects</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <div class="container contact-container">
+                <div class="contact-info fade-in-left">
+                    <span class="section-subtitle">Get in Touch</span>
+                    <h2 class="section-title">Let's work together</h2>
+                    <p class="text">Have a project in mind? I'd love to hear about it. Send me a message and let's
+                        create something amazing.</p>
+
+                    <div class="contact-details">
+                        <div class="item">
+                            <div class="icon"><i class="fa-solid fa-envelope"></i></div>
+                            <div>
+                                <h4>Email</h4>
+                                <a href="mailto:snehakk142006@gmail.com">snehakk142006@gmail.com</a>
+                            </div>
+                        </div>
+                        <div class="item">
+                            <div class="icon"><i class="fa-solid fa-location-dot"></i></div>
+                            <div>
+                                <h4>Location</h4>
+                                <p>New York, USA</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <form class="contact-form fade-in-right" action="mailto:snehakk142006@gmail.com" method="POST"
+                    enctype="text/plain">
+                    <div class="form-group">
+                        <input type="text" id="name" name="name" required placeholder=" ">
+                        <label for="name">Your Name</label>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" id="email" name="email" required placeholder=" ">
+                        <label for="email">Your Email</label>
+                    </div>
+                    <div class="form-group">
+                        <textarea id="message" name="message" required placeholder=" " rows="5"></textarea>
+                        <label for="message">Message</label>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-top">
+                <a href="#" class="logo">Sneha<span>KK.</span></a>
+                <div class="social-links">
+                    <a href="https://github.com/snehakk" target="_blank"><i class="fa-brands fa-github"></i></a>
+                    <a href="https://linkedin.com/in/sneha-kk" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+                    <a href="https://twitter.com/snehakk" target="_blank"><i class="fa-brands fa-twitter"></i></a>
+                    <a href="https://instagram.com/sneha_kk" target="_blank"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Sneha KK. All rights reserved.</p>
+                <p>Designed with <i class="fa-solid fa-heart"></i></p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
